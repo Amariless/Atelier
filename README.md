@@ -101,9 +101,12 @@ There are also calmer themes, such as Atelier, Industrial, Catppuccin and Nord, 
 The effect comes from [cool-retro-term](https://github.com/Swordfish90/cool-retro-term) by Filippo Scognamiglio, through [this fork](https://github.com/Amariless/cool-retro-term).
 
 <details>
-<summary><b>What's new in 1.0.3</b></summary>
+<summary><b>What's new in 1.0</b></summary>
 <br>
 
+- The shutdown timer shows what the computer really has scheduled, also after you close and reopen Atelier, with the time it will turn off (1.0.5).
+- New timer presets: 4 and 6 hours (1.0.5).
+- The window always fits your screen (1.0.5).
 - 20 CRT themes with their own home screen, and real previews in the theme list.
 - Six languages: English, Spanish, Portuguese, French, German and Italian.
 - Saving is safer: a crash or a full disk no longer leaves a file cut off.
@@ -121,9 +124,9 @@ Open the [latest release](https://github.com/Amariless/Atelier/releases/latest) 
 | Your system | File to download | How to install |
 |:---|:---|:---|
 | **Windows 10 or 11** (64-bit) | the `x64-setup.exe` installer | Run it. If SmartScreen appears, choose *More info*, then *Run anyway*. |
-| **Ubuntu, Debian, Linux Mint** | `atelier_1.0.3_amd64.deb` | `sudo apt install ./atelier_1.0.3_amd64.deb` |
-| **Fedora, openSUSE** | `atelier-1.0.3-1.x86_64.rpm` | `sudo dnf install ./atelier-1.0.3-1.x86_64.rpm` or `sudo zypper install --allow-unsigned-rpm ./atelier-1.0.3-1.x86_64.rpm` |
-| **Any other Linux** with glibc 2.35 or newer | `Atelier_1.0.3_amd64.AppImage` | Make it executable (`chmod +x`) and open it. |
+| **Ubuntu, Debian, Linux Mint** | `atelier_1.0.5_amd64.deb` | `sudo apt install ./atelier_1.0.5_amd64.deb` |
+| **Fedora, openSUSE** | `atelier-1.0.5-1.x86_64.rpm` | `sudo dnf install ./atelier-1.0.5-1.x86_64.rpm` or `sudo zypper install --allow-unsigned-rpm ./atelier-1.0.5-1.x86_64.rpm` |
+| **Any other Linux** with glibc 2.35 or newer | `Atelier_1.0.5_amd64.AppImage` | Make it executable (`chmod +x`) and open it. |
 
 </div>
 
