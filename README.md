@@ -96,9 +96,29 @@ Inside the tools, the interface stays easy to read under a layer of scanlines an
   <img src="docs/06-crt-tool.png" alt="The Convert tool with the Green Phosphor theme" width="100%">
 </p>
 
+### Themes shared with Sonora
+
+Sonora, Traza, Coral, Musgo, 1-bit and Turbo come from the [Sonora](https://github.com/Amariless/Sonora) music player. You can also import other themes made for it, from a folder or a .zip, in *Settings → Themes*.
+
+<p align="center">
+  <img src="docs/sonora-themes.jpg" alt="Atelier with six themes shared with Sonora" width="100%">
+</p>
+
 There are also calmer themes, such as Atelier, Industrial, Catppuccin and Nord, and *Desktop colors*, which follows your system palette. The theme list says which ones use more of your computer, and you can turn the effects off or lower their speed.
 
 The effect comes from [cool-retro-term](https://github.com/Swordfish90/cool-retro-term) by Filippo Scognamiglio, through [this fork](https://github.com/Amariless/cool-retro-term).
+
+<details>
+<summary><b>What's new in 1.1</b></summary>
+<br>
+
+- Six new themes shared with Sonora, and a button to import more.
+- Large music libraries are much faster. With 3,000 songs on Linux, scanning went from 2.2 to 0.7 seconds, and going back to the list from 1.5 to 0.2 seconds.
+- Less memory: about half after scanning a large library, and about a third after converting files.
+- The process list in System uses less than half the processor it did.
+- Quitting Atelier stops running conversions and downloads, with no half files left behind.
+
+</details>
 
 <details>
 <summary><b>What's new in 1.0</b></summary>
