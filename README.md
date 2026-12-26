@@ -127,9 +127,9 @@ Open the [latest release](https://github.com/Amariless/Atelier/releases/latest) 
 | Your system | File to download | How to install |
 |:---|:---|:---|
 | **Windows 10 or 11** (64-bit) | the `x64-setup.exe` installer | Run it. If SmartScreen appears, choose *More info*, then *Run anyway*. |
-| **Ubuntu, Debian, Linux Mint** | `atelier_1.0.6_amd64.deb` | `sudo apt install ./atelier_1.0.6_amd64.deb` |
-| **Fedora, openSUSE** | `atelier-1.0.6-1.x86_64.rpm` | `sudo dnf install ./atelier-1.0.6-1.x86_64.rpm` or `sudo zypper install --allow-unsigned-rpm ./atelier-1.0.6-1.x86_64.rpm` |
-| **Any other Linux** with glibc 2.35 or newer | `Atelier_1.0.6_amd64.AppImage` | Make it executable (`chmod +x`) and open it. |
+| **Ubuntu, Debian, Linux Mint** | `atelier_1.1.0_amd64.deb` | `sudo apt install ./atelier_1.1.0_amd64.deb` |
+| **Fedora, openSUSE** | `atelier-1.1.0-1.x86_64.rpm` | `sudo dnf install ./atelier-1.1.0-1.x86_64.rpm` or `sudo zypper install --allow-unsigned-rpm ./atelier-1.1.0-1.x86_64.rpm` |
+| **Any other Linux** with glibc 2.35 or newer | `Atelier_1.1.0_amd64.AppImage` | Make it executable (`chmod +x`) and open it. |
 
 </div>
 
