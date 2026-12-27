@@ -112,6 +112,13 @@ The effect comes from [cool-retro-term](https://github.com/Swordfish90/cool-retr
 <summary><b>What's new in 1.1</b></summary>
 <br>
 
+**1.1.1**
+
+- The light and dark versions of a theme share one card again, split in two. Click the side you want.
+- Theme cards keep the same size with every theme.
+
+**1.1.0**
+
 - Six new themes shared with Sonora, and a button to import more.
 - Large music libraries are much faster. With 3,000 songs on Linux, scanning went from 2.2 to 0.7 seconds, and going back to the list from 1.5 to 0.2 seconds.
 - Less memory: about half after scanning a large library, and about a third after converting files.
@@ -147,9 +154,9 @@ Open the [latest release](https://github.com/Amariless/Atelier/releases/latest) 
 | Your system | File to download | How to install |
 |:---|:---|:---|
 | **Windows 10 or 11** (64-bit) | the `x64-setup.exe` installer | Run it. If SmartScreen appears, choose *More info*, then *Run anyway*. |
-| **Ubuntu, Debian, Linux Mint** | `atelier_1.1.0_amd64.deb` | `sudo apt install ./atelier_1.1.0_amd64.deb` |
-| **Fedora, openSUSE** | `atelier-1.1.0-1.x86_64.rpm` | `sudo dnf install ./atelier-1.1.0-1.x86_64.rpm` or `sudo zypper install --allow-unsigned-rpm ./atelier-1.1.0-1.x86_64.rpm` |
-| **Any other Linux** with glibc 2.35 or newer | `Atelier_1.1.0_amd64.AppImage` | Make it executable (`chmod +x`) and open it. |
+| **Ubuntu, Debian, Linux Mint** | `atelier_1.1.1_amd64.deb` | `sudo apt install ./atelier_1.1.1_amd64.deb` |
+| **Fedora, openSUSE** | `atelier-1.1.1-1.x86_64.rpm` | `sudo dnf install ./atelier-1.1.1-1.x86_64.rpm` or `sudo zypper install --allow-unsigned-rpm ./atelier-1.1.1-1.x86_64.rpm` |
+| **Any other Linux** with glibc 2.35 or newer | `Atelier_1.1.1_amd64.AppImage` | Make it executable (`chmod +x`) and open it. |
 
 </div>
 
